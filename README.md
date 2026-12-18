@@ -1,5 +1,7 @@
 # RetailPulse – Retail Sales Intelligence Platform
 
+![RetailPulse Executive Overview](screenshots/executive-overview.png)
+
 ## Project Overview
 
 RetailPulse is an interactive retail analytics platform developed using Python, SQL and Streamlit. It analyses retail sales transactions and inventory data to uncover patterns in sales performance, product demand, customer returns, stock levels and supplier performance.
