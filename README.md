@@ -103,8 +103,8 @@ retailpulse/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
-cd retailpulse
+git clone https://github.com/Tumi-Manamela/RetailPulse.git
+cd RetailPulse
 ```
 
 ### 2. Create a virtual environment
